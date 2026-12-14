@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+data*.json
+week.json
+poll.json
+polls/
